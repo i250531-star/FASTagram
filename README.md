@@ -1,4 +1,4 @@
-# FASTagram 📸
+# FASTagram 
 ### A Desktop Social Media Application for Campus Life
 
 FASTagram is a C++ desktop-based social media application developed as a semester project for the **Object-Oriented Programming (OOP)** course at FAST National University.
@@ -9,7 +9,7 @@ The application uses **raylib** for graphics and user interaction, while C++17 a
 
 ---
 
-## ✨ Features
+## Features
 
 ### 1. Account Management
 - User registration and login.
@@ -61,7 +61,7 @@ The application uses **raylib** for graphics and user interaction, while C++17 a
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -75,7 +75,7 @@ The application uses **raylib** for graphics and user interaction, while C++17 a
 
 ---
 
-## 🧠 Object-Oriented Programming Concepts
+## Object-Oriented Programming Concepts
 
 FASTagram demonstrates several important OOP concepts:
 
@@ -92,7 +92,7 @@ FASTagram demonstrates several important OOP concepts:
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 FASTagram/
@@ -141,7 +141,7 @@ FASTagram/
 
 ---
 
-## 💾 Data Storage
+## Data Storage
 
 FASTagram uses local file-based storage to maintain application data.
 
@@ -154,7 +154,7 @@ The application operates locally on a single computer and does not require a rem
 
 ---
 
-## 🚀 Installation and Execution
+## Installation and Execution
 
 ### Requirements
 
@@ -194,13 +194,13 @@ The project work is divided into three main modules:
 Each member is responsible for developing and integrating their assigned modules.
 
 **Team Members:**
-- Member A: [Name]
-- Member B: [Name]
-- Member C: [Name]
+- Member A: Laiba Mubashir (25i-0722)
+- Member B: Ayesha Hassan (25i-0800)
+- Member C: Meshaim Abbasi (25i-0531)
 
 ---
 
-## 🖼️ Application Screenshots
+## Application Screenshots
 
 Screenshots of the application can be added here to demonstrate its interface and functionality.
 
@@ -217,7 +217,7 @@ screenshots/
 
 ---
 
-## 📌 Project Information
+## Project Information
 
 - **Project Name:** FASTagram
 - **Course:** Object-Oriented Programming
@@ -228,7 +228,7 @@ screenshots/
 
 ---
 
-## 📜 Credits
+## Credits
 
 All project assets, images, icons and external libraries should be acknowledged in `CREDITS.txt`, including their respective authors, sources and licences.
 
